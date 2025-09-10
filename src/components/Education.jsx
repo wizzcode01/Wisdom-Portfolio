@@ -29,17 +29,17 @@ const Education = () => {
                </div> 
                <div>
                     <small>2024 - date</small>
-                    <h2 className="font-bold text-2xl">Dala Innovation</h2>
+                    <h2 className="font-bold text-[17px]">Dala Innovation</h2>
                     <p>Software Engineer (Backend Engineer)</p>
                </div>
                <div>
                  <small>2025 - date</small>
-                 <h2 className="font-bold text-2xl">Netisens ICT</h2>
+                 <h2 className="font-bold text-[17px]">Netisens ICT</h2>
                  <p>Web Development tutor</p>
                </div>
                 <div>
                  <small>2025 - date</small>
-                 <h2 className="font-bold text-2xl">Petals Solution</h2>
+                 <h2 className="font-bold text-[17px]">Petals Solution</h2>
                  <p>Web Developer</p>
                </div>
             </div>

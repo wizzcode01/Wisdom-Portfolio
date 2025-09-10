@@ -4,6 +4,8 @@ import Navbar from "../components/Navbar"
 import About from "../components/About";
 import Education from "../components/Education";
 import { FaClipboardCheck, FaChartLine, FaShieldAlt } from "react-icons/fa";
+import Pricing from "../components/Pricing";
+import Contact from "../components/Contact";
 
 
 const Landing = () => {
@@ -63,6 +65,8 @@ const Landing = () => {
             <AfterHero cardData={cardData}/>
             <About about={about}/>
             <Education/>
+            <Pricing/>
+            <Contact/>
         </>    
     )
 }

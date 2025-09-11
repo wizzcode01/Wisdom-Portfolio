@@ -2,17 +2,17 @@ import { FaGraduationCap, FaBriefcase } from "react-icons/fa";
 
 const Education = () => {
     return (
-       <div className="w-[85%] ml-32 m-10">
+       <div className="w-full flex flex-col justify-center items-center p-10">
           <div className="flex flex-col justify-center items-center m-5">
-             <h4>Education & Work</h4>
-             <h1 className="text-4xl font-bold">My <span className="text-yellow-500 text-4xl font-bold">Academic and</span></h1>
-             <h1 className="text-yellow-500 text-4xl font-bold">Professional <span className="text-4xl font-bold text-black">Journey</span></h1>
+             <h4 className="font-semibold text-[24px]">Education & Work</h4>
+             <h1 className="text-4xl font-bold">My <span className="text-yellow-500 text-4xl font-bold">Academic {" "}</span>and
+             {" "} <span className="text-4xl font-bold text-yellow-500">Professional </span> Journey</h1>
           </div>
 
           <div className="grid grid-cols-2 gap-4 ">
             <div className="flex flex-col p-10 bg-gray-200 rounded-lg">
                <div className="flex gap-2 items-center">
-                 <FaGraduationCap className="text-black bg-yellow-500 p-2 text-4xl rounded-full"/>
+                 <FaGraduationCap className="text-green-900 bg-yellow-500 p-2 text-4xl rounded-full"/>
                  <h1 className="text-3xl font-bold">Education</h1>
                </div> 
                <div>
@@ -24,7 +24,7 @@ const Education = () => {
 
             <div className="flex flex-col p-10 bg-gray-200 gap-4 rounded-lg">
                <div className="flex gap-2 items-center">
-                 <FaBriefcase className="text-black bg-yellow-500 p-2 text-4xl rounded-full"/>
+                 <FaBriefcase className="text-green-900 bg-yellow-500 p-2 text-4xl rounded-full"/>
                  <h1 className="text-3xl font-bold">Work Experience</h1>
                </div> 
                <div>

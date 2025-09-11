@@ -1,7 +1,9 @@
+import WizzyImage from "../assets/WizzyImg.jpg"
+
 const Hero = ({ heroData }) => {
     return (
         <>
-          <div className=" w-[85%] grid grid-cols-2 ml-32 m-10 bg-white">
+          <div className=" w-full grid grid-cols-2 ml-32 m-10 bg-white">
             <div className="flex flex-col gap-5 w-[80%]">  
               <small className="text-sm"><i>Hello There</i></small>
                <div>
@@ -27,11 +29,15 @@ const Hero = ({ heroData }) => {
                         >{list}</button>
                     ))}
                 </div>
-               
+                
              </div>  
-            {/* <div>
-              <img src="" alt="" />
-            </div> */}
+            <figure className="w-96 h-96 flex-shrink-0">
+                <img 
+                src={WizzyImage} 
+                className="w-full h-full object-cover rounded-lg" 
+                />
+                {/* <figcaption className="sr-only">{data.title}</figcaption>*/}  
+            </figure>
           </div>
         </>
     )

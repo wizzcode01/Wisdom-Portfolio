@@ -3,10 +3,16 @@ import Hero from "../components/Hero"
 import Navbar from "../components/Navbar"
 import About from "../components/About";
 import Education from "../components/Education";
-import { FaClipboardCheck, FaChartLine, FaShieldAlt } from "react-icons/fa";
+import { FaClipboardCheck, FaChartLine, FaShieldAlt, FaArrowRight } from "react-icons/fa";
 import Pricing from "../components/Pricing";
 import Contact from "../components/Contact";
-
+import Testimonial from "../components/Testimonial";
+import Footer from "../components/Footer";
+import Projects from "../components/Projects";
+import portfolioImage from "../assets/portfolio.png";
+import complaints from "../assets/complaints.png";
+import schools from "../assets/schools.png";
+import vanilla from "../assets/vanilla.png";
 
 const Landing = () => {
   const heroData = {
@@ -57,6 +63,70 @@ const Landing = () => {
             text:"Years of Experience"
         }
     ]
+    const testimonial = [
+        {
+            star: "★ ★ ★ ★ ☆ 5.0",
+            review: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iure facere tempora reprehenderit magni rem quod ipsum fugit, dolore at quasi!",
+            img: "",
+            head:"Lewis Samuel",
+            desc: "Founder, Lewis Ventures"
+        },
+         {
+            star: "★ ★ ★ ★ 4.0",
+            review: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iure facere tempora reprehenderit magni rem quod ipsum fugit, dolore at quasi!",
+            img: "",
+            head:"Lewis Samuel",
+            desc: "Founder, Lewis Ventures"
+        },
+         {
+            star: "★ ★ ★ ★ ☆ 5.0",
+            review: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iure facere tempora reprehenderit magni rem quod ipsum fugit, dolore at quasi!",
+            img: "",
+            head:"Lewis Samuel",
+            desc: "Founder, Lewis Ventures"
+        },
+         {
+            star: "★ ★ ★ ★ ☆ 5.0",
+            review: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iure facere tempora reprehenderit magni rem quod ipsum fugit, dolore at quasi!",
+            img: "",
+            head:"Lewis Samuel",
+            desc: "Founder, Lewis Ventures"
+        },
+         {
+            star: "★ ★ ★ ★ 4.0",
+            review: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iure facere tempora reprehenderit magni rem quod ipsum fugit, dolore at quasi!",
+            img: "",
+            head:"Lewis Samuel",
+            desc: "Founder, Lewis Ventures"
+        },
+    ]
+    const projects = [
+        {
+            image: portfolioImage,
+            title: "Portfolio Website",
+            description: "A personal portfolio showcasing projects and skills.",
+            button: <FaArrowRight className="text-4xl text-black bg-white p-2 rounded-full border-green-700 border-2 cursor-pointer"/>,
+        },
+          {
+            image: complaints,
+            title: "A User Complaints Managenment System",
+            description: "A web app for managing and tracking user complaints efficiently.",
+            button: <FaArrowRight className="text-4xl text-black bg-white p-2 rounded-full border-green-700 border-2 cursor-pointer"/>,
+        },
+          {
+            image: schools,
+            title: "School Management App",
+            description: "A full-featured school app with results checking & payments.",
+            button: <FaArrowRight className="text-4xl text-black bg-white p-2 rounded-full border-green-700 border-2 cursor-pointer"/>,
+        },
+         {
+            image: vanilla,
+            title: "Vanilla JS Projects",
+            description: "A collection of small projects built with vanilla JavaScript.",
+            button: <FaArrowRight className="text-4xl text-black bg-white p-2 rounded-full border-green-700 border-2 cursor-pointer"/>,
+        },
+        
+    ]
     
     return (
         <>
@@ -64,9 +134,12 @@ const Landing = () => {
             <Hero heroData={heroData}/>
             <AfterHero cardData={cardData}/>
             <About about={about}/>
+            <Projects projects={projects}/>
             <Education/>
             <Pricing/>
             <Contact/>
+            <Testimonial testimonial={testimonial}/>
+            <Footer/>
         </>    
     )
 }

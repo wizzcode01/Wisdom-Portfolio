@@ -1,14 +1,22 @@
 import { FaArrowLeft, FaArrowRight } from "react-icons/fa"
+import WizzyImage from "../assets/WizzyImg.jpg"
 
 const About = ({about}) => {
     return (
-        <div className="w-full bg-green-900 p-3">
-            <div className="w-[85%] flex justify-center items-center ml-32 m-10 mt-32" >
+        <div className="w-full flex justify-center items-center bg-green-900 p-5">
+            <div className="w-[85%] flex justify-center items-center ml-32 m-10" >
             <div className="grid grid-cols-2">
-                <div>
-                    <img src="/" alt="" />
+                <div className="">
+                    <figure className="w-96 h-96 flex-shrink-0">
+                        <img
+                            src={WizzyImage}
+                            alt="Hero"
+                            className="w-full h-full object-cover rounded-full border-4 border-green-900"
+                        />
+                    </figure>
+
                 </div>
-                <div className="flex gap-4 flex-col">
+                <div className="flex gap-4 flex-col mt-10">
                     <div className="flex items-center gap-2">
                         <FaArrowLeft className="text-lg text-yellow-500"/>
                         <small className="text-white text-lg">About Me</small>
